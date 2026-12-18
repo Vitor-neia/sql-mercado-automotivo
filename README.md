@@ -70,18 +70,22 @@ GROUP BY Accident_History;
    git clone https://github.com/Vitor-neia/sql-mercado-automotivo.git
    cd sql-mercado-automotivo
    ```
-2. O banco `database.db` já vem pronto. Para recriá-lo a partir do CSV, ajuste o caminho do arquivo em `importar.py` para `Base_Dados/automobile_dataset.csv` e rode `python importar.py`.
+2. Gere o banco SQLite a partir do CSV (o `database.db` não fica no repositório):
+   ```bash
+   pip install pandas
+   python importar.py
+   ```
 3. Execute os arquivos `.sql` de cada pasta no SQLite (por exemplo, no DB Browser for SQLite).
 
 ## Estrutura do repositório
 
 ```
 ├── Base_Dados/                 # base CSV
-├── Precificação_Depreciação/   # preço por modelo, cor, ano, km e número de donos
-├── Risco_Histórico/            # acidentes e manutenção
-├── Desempenho_Eficiência/      # potência e consumo
+├── Precificacao_Depreciacao/   # preço por modelo, cor, ano, km e número de donos
+├── Risco_Historico/            # acidentes e manutenção
+├── Desempenho_Eficiencia/      # potência e consumo
 ├── Analise_mercado/            # preço e volume por estado
-├── database.db                 # banco SQLite
+├── .gitignore                  # ignora o database.db gerado localmente
 ├── importar.py                 # carga do CSV no banco
 └── README.md
 ```
