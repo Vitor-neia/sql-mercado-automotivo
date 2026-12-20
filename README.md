@@ -4,6 +4,8 @@
 
 Projeto de análise com **SQL** sobre uma base de 5.500 veículos usados. As consultas tratam valores nulos, calculam as métricas de negócio e alimentam dashboards em **Power BI** com medidas em **DAX**.
 
+> **Sobre os dados:** base sintética (fictícia) do Kaggle, usada para praticar SQL e Power BI. Os resultados não representam o mercado real.
+
 ## Dashboard
 
 **Precificação e Depreciação**
